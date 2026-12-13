@@ -114,7 +114,7 @@ extern "C"{
     void simple_pool_destroy(SimplePool *pool){
         delete pool;
     }
-
+    
     void* simple_pool_alloc(SimplePool* pool){
         if(!pool) return nullptr;
         return pool->alloc();
