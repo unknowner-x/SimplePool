@@ -1,7 +1,10 @@
+# IDE files
 .idea/
 .vscode/
+cmake-*
 .cache
 
-.DS_Store
-
+# Output directories
 build/
+
+.DS_Store

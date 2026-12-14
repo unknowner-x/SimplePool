@@ -5,7 +5,7 @@
 
 /** 
  *  @def SP_EXPORT
- *  The sysmbol export macor.
+ *  The sysmbol export macro.
  *  When building a library, it is expanded into exported attributes.
  */
 #ifdef _MSC_VER
